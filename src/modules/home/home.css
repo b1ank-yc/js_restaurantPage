@@ -1,0 +1,93 @@
+.home__upper {
+    border-bottom: 1px solid lightgray;
+}
+
+.upperPhoto {
+    background-image: url('../../imgs/upperPhoto.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+    width: 100%;
+    height: 30vh;
+    margin-bottom: 10px;
+}
+
+.home__upper > span {
+    color: rgb(168, 113, 9);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.home__upper > h2 {
+    font-weight: 600;
+    font-size: 25px;
+}
+
+.home__upper > p {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.home__upper > button {
+    color: white;
+    font-size: 15px;
+    padding: 12px 12px;
+    font-weight: bold;
+    border-radius: 12px;
+    border: none;
+    background-color: rgb(168, 113, 9);
+    margin-bottom: 20px;
+}
+
+.home__2photoDiv {
+    display: flex;
+    height: 30vh;
+    gap: 10px;
+    align-items: end;
+    justify-content: end;
+}
+
+.home__rightCont,
+.home__leftCont {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.home__rightPhoto,
+.home__leftPhoto {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+    width: 100%;
+    height: 25vh;
+}
+
+.home__rightPhoto {
+    background-image: url('../../imgs/rightPhoto.jpg');
+}
+
+.home__leftPhoto {
+    background-image: url('../../imgs/leftPhoto.jpg');
+}
+
+.home__text {
+    margin-top: 20px;
+    font-size: 21px;
+}
+
+.home__rightCont > h3,
+.home__leftCont > h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.home__rightCont > p,
+.home__leftCont > p {
+    color: gray;
+    font-size: 13px;
+}

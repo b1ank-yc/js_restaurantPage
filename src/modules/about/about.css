@@ -1,0 +1,44 @@
+.about__photo {
+    background-image: url('../../imgs/aboutPhoto.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 30vh;
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.about__orange {
+    color: rgb(168, 113, 9);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.about__h1 {
+    font-weight: 600;
+    font-size: 28px;
+    color: #292824;
+    margin-bottom: 10px;
+}
+
+.about__h2 {
+    font-weight: 600;
+    font-size: 18px;
+    color: #292824;
+    margin-bottom: 10px;
+    padding-top: 10px;
+}
+
+.about__para {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+}
+
+.about__cont > p:first-of-type {
+    padding-bottom: 20px;
+    border-bottom: 1px solid lightgray;
+}
